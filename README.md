@@ -14,4 +14,4 @@
 ## Useful links
 
 - [AutoMapper - Mapping Inheritance](https://docs.automapper.org/en/stable/Mapping-inheritance.html)
-- [How to serialize properties of derived classes with System.Text.Json](https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/polymorphism?pivots=dotnet-8-0)
+- [How to serialize properties of derived classes with System.Text.Json](https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/polymorphism?pivots=dotnet-10-0)
